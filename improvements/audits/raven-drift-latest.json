@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-11-27T15:51:08.335Z",
+	"generatedAt": "2026-11-28T15:15:34.350Z",
 	"specVersion": "1.9.173",
 	"graceDays": 10,
 	"expectedOps": [
@@ -53,60 +53,16 @@
 	"ravenPolicySource": "https://raw.githubusercontent.com/stellar-experimental/stellar-raven/main/src/policy/scout-exposure.ts",
 	"ravenPolicySha256": "b0209205be40d4c58e1e85224163627275e9a4d2aec582a592d2f557287a8043",
 	"inCatalogButExcludedByPolicy": [],
-	"catalogOps": [
-		"analyzeEcosystem",
-		"compareHackathons",
-		"explainRepo",
-		"getBuilders",
-		"getChangelog",
-		"getClusters",
-		"getHackathon",
-		"getHackathons",
-		"getLeaderboard",
-		"getPartner",
-		"getPartners",
-		"getPeople",
-		"getRepoTrust",
-		"getRfps",
-		"getSkill",
-		"getStatus",
-		"hackathonBrief",
-		"listAudits",
-		"listSkills",
-		"resolveProject",
-		"scfPitch",
-		"searchHackathonBuilds",
-		"searchProjects",
-		"searchRepos",
-		"searchResearch",
-		"vetIdea"
-	],
+	"catalogOps": null,
 	"missingFromCatalog": [],
-	"undiscoverable": [
-		"getChanges",
-		"getStablecoins"
-	],
+	"undiscoverable": [],
 	"uncataloged": [],
-	"laggingInCatalog": [
-		{
-			"op": "getAwardRoundCoverage",
-			"addedAt": "2026-11-23",
-			"ageDays": 4
-		},
-		{
-			"op": "getTokenIntegrations",
-			"addedAt": "2026-11-23",
-			"ageDays": 4
-		},
-		{
-			"op": "listContracts",
-			"addedAt": "2026-11-22",
-			"ageDays": 5
-		}
-	],
+	"laggingInCatalog": [],
 	"extraInCatalog": [],
 	"claimedOpCount": null,
 	"auditArchetypeRoutesToRegistry": null,
-	"checked": true,
-	"notes": []
+	"checked": false,
+	"notes": [
+		"no Raven credential (RAVEN_MCP_TOKEN, or ~/.config/stellarlight/raven.token); the catalog half could not run."
+	]
 }
