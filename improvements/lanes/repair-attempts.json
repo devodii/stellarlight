@@ -683,6 +683,15 @@
    "pr": null,
    "costUsd": 0,
    "note": "agent run failed: "
+  },
+  {
+   "rowId": "raven-drift:the-raven-catalog-drift-check-could-not-run",
+   "date": "2026-11-28",
+   "run": "46169316727",
+   "outcome": "error",
+   "pr": null,
+   "costUsd": 0,
+   "note": "agent run failed: "
   }
  ]
 }
