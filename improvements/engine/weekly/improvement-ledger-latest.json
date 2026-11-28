@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-11-27T15:48:49.392Z",
+	"generatedAt": "2026-11-28T14:43:48.441Z",
 	"total": 1071,
 	"open": 36,
 	"refreshQueue": 144,
@@ -7,51 +7,51 @@
 	"lagPastGrace": {
 		"count": 11,
 		"graceDays": 20,
-		"oldestDays": 128,
+		"oldestDays": 129,
 		"probes": [
 			{
 				"id": "raven-routing:reflector-oracle-on-stellar",
-				"days": 128
+				"days": 129
 			},
 			{
 				"id": "raven-routing:jobs-bounties-and-freelance-work-for-stellar-con",
-				"days": 128
+				"days": 129
 			},
 			{
 				"id": "raven-routing:how-does-the-blend-lending-pool-calculate-intere",
-				"days": 91
+				"days": 92
 			},
 			{
 				"id": "raven-routing:who-gives-out-grants-for-building-on-stellar",
-				"days": 83
+				"days": 84
 			},
 			{
 				"id": "raven-routing:show-me-some-example-stellar-projects-i-can-copy",
-				"days": 83
+				"days": 84
 			},
 			{
 				"id": "raven-routing:which-stellar-wallets-support-soroban-contracts",
-				"days": 83
+				"days": 84
 			},
 			{
 				"id": "raven-routing:which-stellar-projects-had-a-smart-contract-audi",
-				"days": 83
+				"days": 84
 			},
 			{
 				"id": "raven-routing:how-does-blend-calculate-interest-accrual",
-				"days": 83
+				"days": 84
 			},
 			{
 				"id": "raven-routing:which-anchors-actually-implement-sep-24",
-				"days": 83
+				"days": 84
 			},
 			{
 				"id": "raven-routing:how-much-has-the-stellar-community-fund-awarded-",
-				"days": 83
+				"days": 84
 			},
 			{
 				"id": "raven-routing:which-verticals-on-stellar-have-the-least-compet",
-				"days": 83
+				"days": 84
 			}
 		]
 	},
@@ -83,7 +83,7 @@
 			}
 		}
 	},
-	"oldestOpenDays": 32,
+	"oldestOpenDays": 33,
 	"inWave": 0,
 	"highOpen": 33,
 	"staleHighOpen": 1,
@@ -129,7 +129,7 @@
 		{
 			"source": "raven-routing",
 			"open": 17,
-			"days": 74
+			"days": 75
 		}
 	],
 	"topOpen": [

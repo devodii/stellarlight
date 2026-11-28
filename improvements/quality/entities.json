@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-27T17:37:29.685Z",
+ "generatedAt": "2026-11-28T14:43:57.506Z",
  "surfaces": [
   {
    "surface": "code",
@@ -64,7 +64,7 @@
   "lagPastGrace": {
    "count": 11,
    "graceDays": 20,
-   "oldestDays": 128,
+   "oldestDays": 129,
    "probes": [
     "raven-routing:reflector-oracle-on-stellar",
     "raven-routing:jobs-bounties-and-freelance-work-for-stellar-con",
@@ -322,11 +322,11 @@
   "openByAge": [
    {
     "bucket": "≤7d",
-    "count": 19
+    "count": 18
    },
    {
     "bucket": "8–30d",
-    "count": 16
+    "count": 17
    },
    {
     "bucket": "31–60d",
@@ -9706,7 +9706,7 @@
     ]
    },
    "mainnetJoin": {
-    "pool": 5904,
+    "pool": 5905,
     "poolMeans": "rows the scanner marked as deployable contracts, the only rows a mainnet join applies to",
     "joined": 138
    }
@@ -11338,7 +11338,7 @@
     "missing": 344,
     "of": 383,
     "share": 89.8,
-    "whyItMatters": "Without a verified contract join we can say code exists, never that it is USED on mainnet. Denominator is the expected tier only — 5521 further low-signal deployable repos (demos/tutorials/experiments) are deliberately excluded: absence of a mainnet join there is expected-normal, and sweeping them in overstated this gap ~10×.",
+    "whyItMatters": "Without a verified contract join we can say code exists, never that it is USED on mainnet. Denominator is the expected tier only — 5522 further low-signal deployable repos (demos/tutorials/experiments) are deliberately excluded: absence of a mainnet join there is expected-normal, and sweeping them in overstated this gap ~10×.",
     "closedBy": "Contract attribution during the scan wave. Absence is absence of a join, never proof of disuse.",
     "exampleSource": "expected-tier deployable contracts (project-linked or repoScore >= 60, not archived) without a join",
     "examplePoolSize": 344,
