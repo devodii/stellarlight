@@ -5,19 +5,21 @@
       "id": "agentic-payments-x402",
       "category": "agentic-payments",
       "mode": "research",
-      "status": "PASS",
-      "matched": true,
-      "missingRegexes": [],
+      "status": "FAIL",
+      "matched": false,
+      "missingRegexes": [
+        "x402|machine payment|agentic payment"
+      ],
       "forbiddenHits": [],
-      "topScore": 0.7558936476707458,
-      "urlOk": true,
-      "scoreOk": true,
+      "topScore": null,
+      "urlOk": null,
+      "scoreOk": null,
       "top1Ok": null,
       "uniqueOk": null,
       "thin": false,
       "junk": 0,
       "badTitle": 0,
-      "sample": "Agentic Payments: HTTP-Native Payment Protocols for AI Agent"
+      "sample": "ERROR: fetch failed"
     },
     {
       "id": "standards-anchor-deposit",
@@ -279,7 +281,7 @@
       "matched": true,
       "missingRegexes": [],
       "forbiddenHits": [],
-      "topScore": 0.8488836884498596,
+      "topScore": 0.8488524556159973,
       "urlOk": null,
       "scoreOk": null,
       "top1Ok": null,
@@ -297,7 +299,7 @@
       "matched": true,
       "missingRegexes": [],
       "forbiddenHits": [],
-      "topScore": 0.8235703706741333,
+      "topScore": 0.8238770961761475,
       "urlOk": null,
       "scoreOk": null,
       "top1Ok": null,
@@ -333,7 +335,7 @@
       "matched": true,
       "missingRegexes": [],
       "forbiddenHits": [],
-      "topScore": 0.7723475694656372,
+      "topScore": 0.7720946073532104,
       "urlOk": null,
       "scoreOk": null,
       "top1Ok": null,
@@ -369,7 +371,7 @@
       "matched": true,
       "missingRegexes": [],
       "forbiddenHits": [],
-      "topScore": 0.8114129304885864,
+      "topScore": 0.8115300536155701,
       "urlOk": null,
       "scoreOk": null,
       "top1Ok": null,
@@ -665,7 +667,7 @@
       "thin": false,
       "junk": 0,
       "badTitle": 0,
-      "sample": "Software Versions"
+      "sample": "Stellar Weekly Roundup: Week of Nov 27, 2026"
     },
     {
       "id": "recent-mainnet-upgrade",
@@ -693,7 +695,7 @@
       "matched": true,
       "missingRegexes": [],
       "forbiddenHits": [],
-      "topScore": 0.6917385458946228,
+      "topScore": 0.6918634176254272,
       "urlOk": null,
       "scoreOk": true,
       "top1Ok": null,
@@ -809,7 +811,7 @@
       "thin": false,
       "junk": 0,
       "badTitle": 0,
-      "sample": "SDF bug-bounty consolidation (effective 2026-05-07)"
+      "sample": "Stellar Weekly Roundup: Week of Nov 27, 2026"
     },
     {
       "id": "q-org-sdf-structure-mandate",
@@ -958,5 +960,5 @@
       "sample": "Publish events from a smart contract"
     }
   ],
-  "generatedAt": "2026-11-28T14:36:29Z"
+  "generatedAt": "2026-11-29T14:38:16Z"
 }

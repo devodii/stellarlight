@@ -1,57 +1,57 @@
 {
-	"generatedAt": "2026-11-28T14:43:48.441Z",
-	"total": 1071,
-	"open": 36,
+	"generatedAt": "2026-11-29T14:45:28.529Z",
+	"total": 1073,
+	"open": 38,
 	"refreshQueue": 144,
 	"blockedUpstream": 17,
 	"lagPastGrace": {
 		"count": 11,
 		"graceDays": 20,
-		"oldestDays": 129,
+		"oldestDays": 130,
 		"probes": [
 			{
 				"id": "raven-routing:reflector-oracle-on-stellar",
-				"days": 129
+				"days": 130
 			},
 			{
 				"id": "raven-routing:jobs-bounties-and-freelance-work-for-stellar-con",
-				"days": 129
+				"days": 130
 			},
 			{
 				"id": "raven-routing:how-does-the-blend-lending-pool-calculate-intere",
-				"days": 92
+				"days": 93
 			},
 			{
 				"id": "raven-routing:who-gives-out-grants-for-building-on-stellar",
-				"days": 84
+				"days": 85
 			},
 			{
 				"id": "raven-routing:show-me-some-example-stellar-projects-i-can-copy",
-				"days": 84
+				"days": 85
 			},
 			{
 				"id": "raven-routing:which-stellar-wallets-support-soroban-contracts",
-				"days": 84
+				"days": 85
 			},
 			{
 				"id": "raven-routing:which-stellar-projects-had-a-smart-contract-audi",
-				"days": 84
+				"days": 85
 			},
 			{
 				"id": "raven-routing:how-does-blend-calculate-interest-accrual",
-				"days": 84
+				"days": 85
 			},
 			{
 				"id": "raven-routing:which-anchors-actually-implement-sep-24",
-				"days": 84
+				"days": 85
 			},
 			{
 				"id": "raven-routing:how-much-has-the-stellar-community-fund-awarded-",
-				"days": 84
+				"days": 85
 			},
 			{
 				"id": "raven-routing:which-verticals-on-stellar-have-the-least-compet",
-				"days": 84
+				"days": 85
 			}
 		]
 	},
@@ -67,26 +67,26 @@
 	"closingRate": 0.21,
 	"silenceShare": 0.61,
 	"recurrence": {
-		"reopened": 20,
+		"reopened": 21,
 		"reopenedShareOfClosures": 0.02,
 		"regressedFromVerified": 0,
 		"recurredAfterSilence": {
 			"last30d": {
-				"newFindings": 197,
-				"recurred": 168,
-				"ratePct": 85.3
+				"newFindings": 199,
+				"recurred": 169,
+				"ratePct": 84.9
 			},
 			"lifetime": {
-				"newFindings": 1071,
-				"recurred": 492,
+				"newFindings": 1073,
+				"recurred": 493,
 				"ratePct": 45.9
 			}
 		}
 	},
-	"oldestOpenDays": 33,
+	"oldestOpenDays": 89,
 	"inWave": 0,
-	"highOpen": 33,
-	"staleHighOpen": 1,
+	"highOpen": 34,
+	"staleHighOpen": 2,
 	"bySurface": [
 		{
 			"surface": "code",
@@ -94,19 +94,19 @@
 			"total": 314
 		},
 		{
+			"surface": "retrieval",
+			"open": 3,
+			"total": 350
+		},
+		{
 			"surface": "directory",
 			"open": 3,
 			"total": 277
 		},
 		{
-			"surface": "retrieval",
-			"open": 2,
-			"total": 349
-		},
-		{
 			"surface": "consumer",
-			"open": 2,
-			"total": 38
+			"open": 3,
+			"total": 39
 		},
 		{
 			"surface": "corpus",
@@ -129,10 +129,17 @@
 		{
 			"source": "raven-routing",
 			"open": 17,
-			"days": 75
+			"days": 76
 		}
 	],
 	"topOpen": [
+		{
+			"id": "nightly-field-population:repos-codeverified-contractinterface-soroban-abi",
+			"surface": "code",
+			"source": "nightly-field-population",
+			"probe": "repos.codeVerified.contractInterface (Soroban ABI, 2026-08-08)",
+			"severity": "high"
+		},
 		{
 			"id": "raven-loop:recent-mainnet-upgrade",
 			"surface": "consumer",
@@ -180,13 +187,6 @@
 			"surface": "consumer",
 			"source": "raven-loop",
 			"probe": "latest soroban release",
-			"severity": "high"
-		},
-		{
-			"id": "engine-d-demand:pi-network",
-			"surface": "retrieval",
-			"source": "engine-d-demand",
-			"probe": "pi network",
 			"severity": "high"
 		}
 	]

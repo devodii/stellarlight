@@ -1,5 +1,11 @@
 {
-	"generatedAt": "2026-11-28T14:36:05.658Z",
+	"generatedAt": "2026-11-29T14:37:52.330Z",
 	"detector": "field-population",
-	"failures": []
+	"failures": [
+		{
+			"probe": "repos.codeVerified.contractInterface (Soroban ABI, 2026-08-08)",
+			"note": "fetch failed: fetch failed",
+			"surface": "code"
+		}
+	]
 }

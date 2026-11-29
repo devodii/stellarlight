@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T14:43:57.506Z",
+ "generatedAt": "2026-11-29T14:45:37.948Z",
  "surfaces": [
   {
    "surface": "code",
@@ -9,24 +9,24 @@
    "verifiedFindings": 0
   },
   {
-   "surface": "directory",
-   "means": "the project rows themselves, fields, types, provenance",
-   "openFindings": 3,
-   "clearedFindings": 248,
-   "verifiedFindings": 0
-  },
-  {
    "surface": "retrieval",
    "means": "search and ranking across projects, repos, research",
-   "openFindings": 2,
+   "openFindings": 3,
    "clearedFindings": 347,
    "verifiedFindings": 0
   },
   {
    "surface": "consumer",
    "means": "questions real consumers asked that we answered weakly",
-   "openFindings": 2,
+   "openFindings": 3,
    "clearedFindings": 19,
+   "verifiedFindings": 0
+  },
+  {
+   "surface": "directory",
+   "means": "the project rows themselves, fields, types, provenance",
+   "openFindings": 3,
+   "clearedFindings": 248,
    "verifiedFindings": 0
   },
   {
@@ -53,8 +53,8 @@
  ],
  "findings": {
   "states": "open + refreshQueue + blockedUpstream + cleared + verified = total, disjoint. `open` is the DEFECT backlog we can act on here; `refreshQueue` is open rows that are a refresh rather than a fix (a curated note citing a version upstream has since bumped — true on its asOf date, so not a defect); `blockedUpstream` is open rows an upstream consumer decides (Raven has not re-read our text, or its scorer decides regardless of our text) — carried and re-classified every run, never folded into `open` and never dropped. Kept apart so `open` means work.",
-  "total": 1071,
-  "open": 36,
+  "total": 1073,
+  "open": 38,
   "refreshQueue": 144,
   "blockedUpstream": 17,
   "blockedBy": {
@@ -64,7 +64,7 @@
   "lagPastGrace": {
    "count": 11,
    "graceDays": 20,
-   "oldestDays": 129,
+   "oldestDays": 130,
    "probes": [
     "raven-routing:reflector-oracle-on-stellar",
     "raven-routing:jobs-bounties-and-freelance-work-for-stellar-con",
@@ -84,12 +84,12 @@
   "byKind": {
    "definition": "world = the detector compared our record with the ecosystem and the ecosystem differs or moved (a dead link, a stale note, a project that shut down, a duplicate row, an overstated SCF claim) — the product WORKING, repaired by curation. instrument = our own measurement or serving broke (a golden question we fail, a spec that lies about live behaviour, a promised field served empty). open counts every still-open row across the three open buckets: world.open + instrument.open = open + refreshQueue + blockedUpstream.",
    "world": {
-    "open": 173,
+    "open": 172,
     "total": 573
    },
    "instrument": {
-    "open": 24,
-    "total": 498
+    "open": 27,
+    "total": 500
    }
   },
   "byFailureMode": [
@@ -104,10 +104,10 @@
    },
    {
     "mode": "repo-gone",
-    "open": 26,
+    "open": 25,
     "refresh": 0,
     "blocked": 0,
-    "cleared": 159,
+    "cleared": 160,
     "verified": 0,
     "surface": "code"
    },
@@ -185,7 +185,7 @@
    },
    {
     "mode": "golden-fail",
-    "open": 1,
+    "open": 2,
     "refresh": 0,
     "blocked": 0,
     "cleared": 6,
@@ -239,10 +239,10 @@
    },
    {
     "mode": "population-miss",
-    "open": 0,
+    "open": 1,
     "refresh": 0,
     "blocked": 0,
-    "cleared": 4,
+    "cleared": 3,
     "verified": 0,
     "surface": "code"
    },
@@ -310,6 +310,15 @@
     "surface": "directory"
    },
    {
+    "mode": "could-not-check",
+    "open": 1,
+    "refresh": 0,
+    "blocked": 0,
+    "cleared": 0,
+    "verified": 0,
+    "surface": "consumer"
+   },
+   {
     "mode": "supersession-unrecorded",
     "open": 0,
     "refresh": 25,
@@ -322,11 +331,11 @@
   "openByAge": [
    {
     "bucket": "≤7d",
-    "count": 18
+    "count": 17
    },
    {
     "bucket": "8–30d",
-    "count": 17
+    "count": 19
    },
    {
     "bucket": "31–60d",
@@ -334,10 +343,16 @@
    },
    {
     "bucket": ">60d",
-    "count": 0
+    "count": 1
    }
   ],
   "recentlyCleared": [
+   {
+    "probe": "Tiago-Alcantara/awall-x402",
+    "surface": "code",
+    "failureMode": "repo-gone",
+    "clearedAt": "2026-11-29"
+   },
    {
     "probe": "command-robotics",
     "surface": "directory",
@@ -379,30 +394,24 @@
     "surface": "directory",
     "failureMode": "broken-link",
     "clearedAt": "2026-11-26"
-   },
-   {
-    "probe": "https://versotek.io",
-    "surface": "directory",
-    "failureMode": "broken-link",
-    "clearedAt": "2026-11-26"
    }
   ],
   "closure": {
    "definition": "recurredAfterSilence is the metric that steers: the share of NEW findings repeating a (surface, failureMode) pair we had already closed ON SILENCE — closed without repairing, and it came back in kind. reopened is the exact-id version: a finding a detector raised again after closure. classRecurrence is context only.",
    "recurredAfterSilence": {
     "last30d": {
-     "newFindings": 197,
-     "recurred": 168,
-     "ratePct": 85.3
+     "newFindings": 199,
+     "recurred": 169,
+     "ratePct": 84.9
     },
     "lifetime": {
-     "newFindings": 1071,
-     "recurred": 492,
+     "newFindings": 1073,
+     "recurred": 493,
      "ratePct": 45.9
     }
    },
    "reopened": {
-    "count": 20,
+    "count": 21,
     "shareOfClosures": 0.02,
     "regressedFromVerified": 0,
     "note": "a lower bound — re-clearing a reopened finding wipes its reopenedAt stamp, so reopen→reclear cycles are invisible here. regressedFromVerified counts the strongest case: a fix a human asserted had landed that a detector raised again."
@@ -410,26 +419,26 @@
    "classRecurrence": {
     "note": "structurally near 100% with 8 broad classes — context, not a target",
     "last30d": {
-     "newFindings": 197,
-     "repeats": 197,
+     "newFindings": 199,
+     "repeats": 199,
      "ratePct": 100
     },
     "lifetime": {
-     "newFindings": 1071,
-     "repeats": 1064,
+     "newFindings": 1073,
+     "repeats": 1066,
      "ratePct": 99.3
     },
     "byClass": [
      {
       "class": "cross-surface-consistency",
       "total": 503,
-      "open": 167,
+      "open": 166,
       "firstSeen": "2026-07-22"
      },
      {
       "class": "identity",
-      "total": 332,
-      "open": 18,
+      "total": 333,
+      "open": 19,
       "firstSeen": "2026-07-22"
      },
      {
@@ -447,7 +456,7 @@
      {
       "class": "evidence-population",
       "total": 40,
-      "open": 0,
+      "open": 1,
       "firstSeen": "2026-07-22"
      },
      {
@@ -458,8 +467,8 @@
      },
      {
       "class": "unclassified",
-      "total": 9,
-      "open": 8,
+      "total": 10,
+      "open": 9,
       "firstSeen": "2026-10-26"
      }
     ]
@@ -9708,7 +9717,7 @@
    "mainnetJoin": {
     "pool": 5905,
     "poolMeans": "rows the scanner marked as deployable contracts, the only rows a mainnet join applies to",
-    "joined": 138
+    "joined": 140
    }
   },
   "curatedShape": {
@@ -9758,7 +9767,7 @@
    "activityMix": [
     {
      "label": "dormant",
-     "count": 1460
+     "count": 1462
     },
     {
      "label": "slowing",
@@ -9766,7 +9775,7 @@
     },
     {
      "label": "active",
-     "count": 951
+     "count": 949
     },
     {
      "label": "unknown",
@@ -9823,7 +9832,7 @@
   },
   "withCodeDepth": 11552,
   "withNotes": 1085,
-  "withMainnet": 138,
+  "withMainnet": 140,
   "top": [
    {
     "fullName": "stellar/go-stellar-sdk",
@@ -10968,7 +10977,7 @@
     "id": "s:golden-eval",
     "label": "golden-eval",
     "column": 0,
-    "value": 7
+    "value": 8
    },
    {
     "id": "s:weak-basis-liveness",
@@ -11001,10 +11010,16 @@
     "value": 3
    },
    {
+    "id": "s:raven-drift",
+    "label": "raven-drift",
+    "column": 0,
+    "value": 1
+   },
+   {
     "id": "f:retrieval",
     "label": "retrieval",
     "column": 1,
-    "value": 349
+    "value": 350
    },
    {
     "id": "f:directory",
@@ -11034,7 +11049,7 @@
     "id": "f:consumer",
     "label": "consumer",
     "column": 1,
-    "value": 21
+    "value": 22
    },
    {
     "id": "f:scf",
@@ -11052,7 +11067,7 @@
     "id": "o:open",
     "label": "Open",
     "column": 2,
-    "value": 197
+    "value": 199
    },
    {
     "id": "o:verified",
@@ -11064,240 +11079,247 @@
   "links": [
    {
     "source": 12,
-    "target": 18,
+    "target": 19,
     "sourceId": "s:golden-eval",
     "targetId": "f:retrieval",
-    "value": 7
+    "value": 8
    },
    {
-    "source": 18,
-    "target": 25,
+    "source": 19,
+    "target": 26,
     "sourceId": "f:retrieval",
     "targetId": "o:cleared",
     "value": 347
    },
    {
     "source": 3,
-    "target": 18,
+    "target": 19,
     "sourceId": "s:engine-d-demand",
     "targetId": "f:retrieval",
     "value": 53
    },
    {
     "source": 0,
-    "target": 18,
+    "target": 19,
     "sourceId": "s:engine-a-recall",
     "targetId": "f:retrieval",
     "value": 289
    },
    {
     "source": 10,
-    "target": 24,
+    "target": 25,
     "sourceId": "s:scf-crosscheck",
     "targetId": "f:scf",
     "value": 16
    },
    {
-    "source": 24,
-    "target": 25,
+    "source": 25,
+    "target": 26,
     "sourceId": "f:scf",
     "targetId": "o:cleared",
     "value": 16
    },
    {
     "source": 11,
-    "target": 21,
+    "target": 22,
     "sourceId": "s:engine-e-contract",
     "targetId": "f:contract",
     "value": 13
    },
    {
-    "source": 21,
-    "target": 27,
+    "source": 22,
+    "target": 28,
     "sourceId": "f:contract",
     "targetId": "o:verified",
     "value": 7
    },
    {
-    "source": 21,
-    "target": 25,
+    "source": 22,
+    "target": 26,
     "sourceId": "f:contract",
     "targetId": "o:cleared",
     "value": 40
    },
    {
     "source": 5,
-    "target": 23,
+    "target": 24,
     "sourceId": "s:raven-routing",
     "targetId": "f:consumer",
     "value": 36
    },
    {
-    "source": 23,
-    "target": 25,
+    "source": 24,
+    "target": 26,
     "sourceId": "f:consumer",
     "targetId": "o:cleared",
     "value": 19
    },
    {
-    "source": 23,
-    "target": 26,
+    "source": 24,
+    "target": 27,
     "sourceId": "f:consumer",
     "targetId": "o:open",
-    "value": 19
+    "value": 20
    },
    {
     "source": 17,
-    "target": 20,
+    "target": 21,
     "sourceId": "s:raven-loop",
     "targetId": "f:code",
     "value": 1
    },
    {
-    "source": 20,
-    "target": 25,
+    "source": 21,
+    "target": 26,
     "sourceId": "f:code",
     "targetId": "o:cleared",
     "value": 170
    },
    {
     "source": 3,
-    "target": 19,
+    "target": 20,
     "sourceId": "s:engine-d-demand",
     "targetId": "f:directory",
     "value": 63
    },
    {
-    "source": 19,
-    "target": 25,
+    "source": 20,
+    "target": 26,
     "sourceId": "f:directory",
     "targetId": "o:cleared",
     "value": 248
    },
    {
     "source": 6,
-    "target": 21,
+    "target": 22,
     "sourceId": "s:nightly-drift",
     "targetId": "f:contract",
     "value": 31
    },
    {
     "source": 7,
-    "target": 22,
+    "target": 23,
     "sourceId": "s:nightly-battery",
     "targetId": "f:corpus",
     "value": 29
    },
    {
-    "source": 22,
-    "target": 25,
+    "source": 23,
+    "target": 26,
     "sourceId": "f:corpus",
     "targetId": "o:cleared",
     "value": 27
    },
    {
     "source": 14,
-    "target": 20,
+    "target": 21,
     "sourceId": "s:nightly-field-population",
     "targetId": "f:code",
     "value": 4
    },
    {
     "source": 8,
-    "target": 19,
+    "target": 20,
     "sourceId": "s:nightly-completeness",
     "targetId": "f:directory",
     "value": 29
    },
    {
+    "source": 21,
+    "target": 27,
+    "sourceId": "f:code",
+    "targetId": "o:open",
+    "value": 144
+   },
+   {
     "source": 15,
-    "target": 21,
+    "target": 22,
     "sourceId": "s:nightly-claims",
     "targetId": "f:contract",
     "value": 4
    },
    {
     "source": 4,
-    "target": 20,
+    "target": 21,
     "sourceId": "s:nightly-note-freshness",
     "targetId": "f:code",
     "value": 99
    },
    {
-    "source": 20,
-    "target": 26,
-    "sourceId": "f:code",
-    "targetId": "o:open",
-    "value": 144
-   },
-   {
     "source": 2,
-    "target": 19,
+    "target": 20,
     "sourceId": "s:link-health",
     "targetId": "f:directory",
     "value": 174
    },
    {
-    "source": 19,
-    "target": 26,
+    "source": 20,
+    "target": 27,
     "sourceId": "f:directory",
     "targetId": "o:open",
     "value": 29
    },
    {
     "source": 1,
-    "target": 20,
+    "target": 21,
     "sourceId": "s:gone-repos",
     "targetId": "f:code",
     "value": 185
    },
    {
     "source": 9,
-    "target": 20,
+    "target": 21,
     "sourceId": "s:supersession-freshness",
     "targetId": "f:code",
     "value": 25
    },
    {
     "source": 13,
-    "target": 19,
+    "target": 20,
     "sourceId": "s:weak-basis-liveness",
     "targetId": "f:directory",
     "value": 7
    },
    {
     "source": 16,
-    "target": 19,
+    "target": 20,
     "sourceId": "s:packet-recheck",
     "targetId": "f:directory",
     "value": 4
    },
    {
     "source": 17,
-    "target": 23,
+    "target": 24,
     "sourceId": "s:raven-loop",
     "targetId": "f:consumer",
     "value": 2
    },
    {
-    "source": 18,
-    "target": 26,
+    "source": 19,
+    "target": 27,
     "sourceId": "f:retrieval",
     "targetId": "o:open",
-    "value": 2
+    "value": 3
    },
    {
-    "source": 22,
-    "target": 26,
+    "source": 23,
+    "target": 27,
     "sourceId": "f:corpus",
     "targetId": "o:open",
     "value": 2
    },
    {
-    "source": 21,
-    "target": 26,
+    "source": 22,
+    "target": 27,
     "sourceId": "f:contract",
     "targetId": "o:open",
+    "value": 1
+   },
+   {
+    "source": 18,
+    "target": 24,
+    "sourceId": "s:raven-drift",
+    "targetId": "f:consumer",
     "value": 1
    }
   ]
